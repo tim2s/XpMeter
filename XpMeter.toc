@@ -1,0 +1,9 @@
+## Interface: 11508
+## Title: XP Meter
+## Notes: Simple XP metering tool
+## Version: 0.0.1
+## DefaultState: Enabled
+## LoadOnDemand: 0
+## SavedVariablesPerCharacter: XpMeterDB
+
+XpMeter.lua
